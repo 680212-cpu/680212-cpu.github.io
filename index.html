@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ร้านไอติมหวานเย็น</title>
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #fff8f0;
+      color: #333;
+    }
+    header {
+      background-color: #ffb6c1;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background-color: #ffc0cb;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      margin: 0 15px;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      padding: 20px;
+    }
+    .menu-item {
+      background-color: #fff0f5;
+      padding: 15px;
+      margin-bottom: 10px;
+      border-radius: 10px;
+    }
+    footer {
+      background-color: #ffb6c1;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+    input, textarea, select, button {
+      display: block;
+      margin-top: 10px;
+      width: 100%;
+      padding: 8px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1> ร้านไอติมหวานเย็น </h1>
+  <p>ไอติมโฮมเมด สดใหม่ หวานเย็นชื่นใจ!</p>
+</header>
+
+<nav>
+  <a href="#menu">เมนู</a>
+  <a href="#about">เกี่ยวกับร้าน</a>
+  <a href="#order">สั่งซื้อ</a>
+  <a href="#contact">ติดต่อ</a>
+</nav>
+
+<section id="menu">
+  <h2>เมนูไอติมของเรา</h2>
+  <div class="menu-item">
+    <h3> ไอติมสตรอว์เบอร์รี</h3>
+    <p>หวานอมเปรี้ยว สดชื่น!</p>
+    <p>ราคา: 35 บาท</p>
+  </div>
+  <div class="menu-item">
+    <h3> ไอติมช็อกโกแลต</h3>
+    <p>เข้มข้นสะใจสำหรับคนรักช็อกโกแลต</p>
+    <p>ราคา: 40 บาท</p>
+  </div>
+  <div class="menu-item">
+    <h3> ไอติมมะม่วง</h3>
+    <p>กลิ่นหอมของมะม่วงแท้</p>
+    <p>ราคา: 35 บาท</p>
+  </div>
+</section>
+
+<section id="about">
+  <h2>เกี่ยวกับร้าน</h2>
+  <p>ร้านไอติมหวานเย็นเปิดบริการมาแล้วกว่า 5 ปี ใช้วัตถุดิบสดใหม่จากธรรมชาติ ไม่ใส่สารกันบูด พร้อมบริการส่งถึงบ้าน!</p>
+</section>
+
+<section id="order">
+  <h2>สั่งซื้อไอติม</h2>
+  <form>
+    <label for="name">ชื่อของคุณ:</label>
+    <input type="text" id="name" name="name" required>
+
+    <label for="flavor">เลือกรสชาติ:</label>
+    <select id="flavor" name="flavor">
+      <option value="strawberry">สตรอว์เบอร์รี</option>
+      <option value="chocolate">ช็อกโกแลต</option>
+      <option value="mango">มะม่วง</option>
+    </select>
+
+    <label for="quantity">จำนวน (ถ้วย):</label>
+    <input type="number" id="quantity" name="quantity" min="1" required>
+
+    <label for="address">ที่อยู่จัดส่ง:</label>
+    <textarea id="address" name="address" rows="4" required></textarea>
+
+    <button type="submit">ส่งคำสั่งซื้อ</button>
+  </form>
+</section>
+
+<section id="contact">
+  <h2>ติดต่อเรา</h2>
+  <p> ที่อยู่: 123 ถนนไอติมหวานเย็น เขตอร่อย กรุงเทพฯ</p>
+  <p> โทร: 091-234-5678</p>
+  <p> อีเมล: icecreamshop@example.com</p>
+</section>
+
+<footer>
+  <p>© 2025 ร้านไอติมหวานเย็น | สงวนลิขสิทธิ์</p>
+</footer>
+
+</body>
+</html>
